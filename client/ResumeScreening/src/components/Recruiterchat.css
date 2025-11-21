@@ -1,0 +1,120 @@
+.custom-chat-container {
+    height: 100vh;
+    display: flex;
+}
+.chat-section{
+    padding: 0;
+}
+.custom-sidebar {
+    width: 25%;
+    box-shadow: 0 0 8px #61045f;
+    border-right: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.search-box {
+    background-color: #61045f;
+    padding: 10px;
+}
+
+.user-list {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-behavior: smooth;
+}
+
+.custom-sidebar .list-group-item {
+    background-color: #61045f;
+    border: none;
+    padding: 12px;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.custom-sidebar .list-group-item:hover {
+    background-color: #fafdff;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+}
+
+.custom-chat-window {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.custom-chat-window header {
+    background-color: #61045f;
+    padding: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.custom-messages {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 25px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-behavior: smooth;
+}
+
+.chat-bubble {
+    max-width: 60%;
+    padding: 10px 15px;
+    font-size: 0.9rem;
+    word-wrap: break-word;
+}
+
+.chat-bubble.bg-secondary {
+    background-color: #3a3a3a;
+}
+
+.chat-bubble.bg-primary {
+    background-color: #007bff;
+}
+
+.chat-input-container {
+    background-color: #fff;
+    padding: 12px 15px;
+    border-top: 1px solid #333;
+}
+
+.chat-input-container input {
+    background-color: #fff;
+    border: 2px solid #61045f;
+    padding: 12px 15px;
+    color: #000;
+    border-radius: 20px;
+    outline: none;
+}
+
+.chat-input-container input::placeholder {
+    color: #000;
+}
+
+.send-button {
+    
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.send-button:hover {
+    transform: scale(1.1);
+}
+
+.send-button:focus {
+    outline: none;
+}

@@ -1,0 +1,16 @@
+# Python / Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+server/env/
+
+# Node (if React frontend)
+node_modules/
+
+# Others
+*.log
